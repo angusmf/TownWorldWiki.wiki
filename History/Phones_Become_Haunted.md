@@ -1,0 +1,3 @@
+# Phones Become Haunted
+When [humans](..\Creatures\Humans.md) attempted to build their [colony](./Human_Colony.md), they knew that communications would face difficulties not found on [Earth](..\Locations\Earth.md), but had no idea the extent. First of all, [orbital navigation](..\Concepts\Navigational_Hazards_In_Orbit.md) around [Town World](..\..\Town_World.md) is surprisingly risky. This makes satellites impractical, [Bill the Computer](..\Characters\Bill_the_Computer.md) and the station on [the Moon](..\Locations\The_Moon.md) were supposed to provide global communication, but he must have found something [more interesting](..\Tales\Bill_Gets_Up_To_Something.md) to occupy his endless time.
+

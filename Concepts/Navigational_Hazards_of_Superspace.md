@@ -1,0 +1,4 @@
+# Navigational Hazards of Superspace
+In one of those classic trade-offs, the early [colonists](..\History\Human_Colony.md) of [Town World](..\..\Town_World.md) were forced to arrive in small numbers due to the essential impossibility of traveling from [Earth](..\Locations\Earth.md) (located in normal [Space](..\Locations\Space.md)) to any particular point in [Superspace.](..\Locations\Superspace.md) Even with their relatively foolproof [tips and tricks](./Human_Technology.md) for getting it done anyway, there were apparently limits. A delicate balance of mass, velocity and certainty were required if one wanted to arrive near enough Town World to actually see the sights in their own lifetime and with any luggage. [Attempts](..\History\Shipping_Mishap.md) were made to risk sending larger parcels, but they wound up so far displaced in [time](./Time.md) amd/or superspace as to be almost useless.
+
+

@@ -1,0 +1,4 @@
+# Dragon Riders
+[Fairies](..\Creatures\Fairies.md) who develop a rapport with a [dragon](..\Creatures\Flower-Headed_Dragons.md) may convince it to go hither and thither, perhaps picking up a thing or two. The [flower headed dragons](..\Creatures\Flower-Headed_Dragons.md) are easily distracted, so a fairy called the "Rider" follows the dragon to keep it roughly on track and on task. They do not actually ride the dragon, since that would be dangerous and difficult, as well as  unnecessary for another flying creature. (Some of the [ghosts](..\Creatures\Ghosts.md) claim to have ridden the backs of [true dragons](..\Creatures\True_Dragons.md)… at least briefly.)
+[Spider silk](..\Resources\Spider_Silk.md) slings can be used to carry items suspended below the dragons. It isn't a gentle landing, so not suitable for all packages.
+

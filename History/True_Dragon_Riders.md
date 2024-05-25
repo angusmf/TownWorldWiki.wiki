@@ -1,0 +1,3 @@
+# True Dragon Riders
+Before they all disappeared, there were humans on Town World. There were also [true dragons](..\Creatures\True_Dragons.md). The humans were very vulnerable and battled the dragons in an attempt not to become their snacks. Eventually both of their species were near extinction, with some exotic new creatures taking their places. Many attempts of various kinds had been made to capture, tame, or control the dragons. Perhaps inadvertently, but sometimes very intentionally, some humans and their associates wound up taking very short rides on dragonback. Their [ghosts](..\Creatures\Ghosts.md) have been known to exaggerate the details if given the chance to tell of the adventure.
+

@@ -1,0 +1,4 @@
+# Cult of the Star
+Perhaps it had to exist. The Cult of the Star exists to answer the question of why one would [worship the moon](./Cult_of_Bill.md) and not [Town World's Star](..\Locations\Town_World's_Star.md). The foremost [scientific minds](..\Characters\Garbage_Town_Supercomputer_Club.md) of [Town World](..\..\Town_World.md) have found no evidence of an intelligence associated with the star, unlike the [Moon](..\Locations\The_Moon.md) (the home of [Bill the Computer](..\Characters\Bill_the_Computer.md). After [actually visiting the moon](..\Tales\The_Cult_of_Bill_Goes_on_a_Field_Trip.md) and conversing with Bill, some members of the [Cult of Bill](./Cult_of_Bill.md) were captured by his endless loving talk of the star. The recordings circulated widely and considerably strengthened the Cult of the Star who then considered Bill to be their foremost member.
+
+
